@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "958941885669",
+    "project_id": "demo2playresfrom2cellphonest",
+    "storage_bucket": "demo2playresfrom2cellphonest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958941885669:android:1db93a83d23ca5ef3b900c",
+        "android_client_info": {
+          "package_name": "com.example.demo2playresfrom2cellphonest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_VsAzeVpuTd6mPwHnmX6zfZgwFlkV-vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
